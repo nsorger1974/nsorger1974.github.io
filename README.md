@@ -88,6 +88,22 @@ founder" tab on the home page and in the founder section of the About page.
 Keep the `images/` folder next to the HTML files when you upload — that's what
 the `src="images/…"` paths point to.
 
+## The route map (added November 2026)
+
+`images/morocco-route-map.svg` is the hand-drawn route map in the "The route"
+section of the Morocco page — real Moroccan (and a sliver of Spanish)
+coastline, with the trip's route traced on top: solid blue for bus legs,
+dotted for the two flights, and the closing leg split into two colors where
+Option A (9-day, via the Ourika Valley) and Option B (7-day, ending in
+Casablanca) part ways.
+
+It's a plain SVG, not a photo, so if a future itinerary change moves a city
+or adds a stop, it has to be rebuilt rather than edited by hand. It was built
+from real coastline data (Natural Earth, via the `world-atlas` npm package)
+projected and drawn with a small Python script — if you ever need to change
+it yourself, the easiest path is to ask Claude to regenerate it with the new
+cities/legs, rather than trying to hand-edit the SVG's path coordinates.
+
 ## Photographs on the Morocco page
 
 All five of your Morocco photographs are placed:
